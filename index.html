@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NandaTsunami | Universo Musical & Trajetória</title>
+    <style>
+        :root {
+            --bg-color: #0b0d10;
+            --card-bg: #14181f;
+            --accent-color: #00d2ff;
+            --accent-glow: rgba(0, 210, 255, 0.2);
+            --text-color: #e6edf3;
+            --text-muted: #8b949e;
+            --border-color: #21262d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(180deg, rgba(0, 210, 255, 0.1) 0%, rgba(11, 13, 16, 1) 100%);
+            border-bottom: 1px solid var(--border-color);
+            padding: 4rem 1.5rem 2rem;
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: var(--accent-glow);
+            color: var(--accent-color);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            border: 1px solid var(--accent-color);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            color: #ffffff;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2rem;
+        }
+
+        .card h2 {
+            font-size: 1.5rem;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .card p {
+            color: #c9d1d9;
+            margin-bottom: 1rem;
+        }
+
+        .card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .timeline {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-top: 1rem;
+            border-left: 2px solid var(--border-color);
+            padding-left: 1.5rem;
+        }
+
+        .timeline-item {
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -1.95rem;
+            top: 0.3rem;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: var(--accent-color);
+            box-shadow: 0 0 10px var(--accent-color);
+        }
+
+        .timeline-year {
+            font-size: 0.85rem;
+            font-weight: bold;
+            color: var(--accent-color);
+        }
+
+        .timeline-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 0.2rem;
+        }
+
+        .highlight-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .highlight-list li {
+            background-color: #1c212a;
+            padding: 1rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        .highlight-list strong {
+            display: block;
+            color: #ffffff;
+            margin-bottom: 0.3rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1.5rem;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            header h1 {
+                font-size: 3.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <span class="badge">Blog & Biografia</span>
+        <h1>NandaTsunami</h1>
+        <p>A união entre rap, funk mandela, moda e ancestralidade na cena urbana brasileira.</p>
+    </header>
+
+    <main class="container">
+        <div class="grid">
+            
+            <!-- Resumo e Contexto -->
+            <section class="card">
+                <h2>🌊 Quem é NandaTsunami?</h2>
+                <p>
+                    <strong>Fernanda Xavier Ferreira Santana</strong>, conhecida artisticamente como <strong>NandaTsunami</strong>, é uma cantora, compositora e rapper paulistana. Nascida no centro de São Paulo e criada no ambiente comercial da Rua 25 de Março, ela transformou suas vivências urbanas e visão estética em um dos nomes de destaque da nova geração do rap nacional.
+                </p>
+                <p>
+                    O nome artístico nasceu da música <em>"Angra dos Reis"</em> do funkeiro MC Daleste, na qual o verso <em>"se eles tiram onda, eu tiro tsunami"</em> serviu de inspiração direta para o apelido que usava desde a adolescência.
+                </p>
+            </section>
+
+            <!-- Como e Quando Começou -->
+            <section class="card">
+                <h2>🎤 Quando e Como Começou?</h2>
+                <p>
+                    Antes de gravar suas próprias rimas, Nanda ingressou no universo artístico através da <strong>moda e das joias</strong>. Aos 19 anos, criava peças de grillz e bijuterias para artistas do hip-hop (como a rapper Ajulliacosta) utilizarem em shows e videoclipes.
+                </p>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">2020 — O Início</div>
+                        <div class="timeline-title">Primeiras Composições na Pandemia</div>
+                        <p>Durante o isolamento social, começou a produzir os próprios beats e escrever versos. O que era um diário pessoal transformou-se no início de sua carreira musical.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-year">2021 - 2024 — Consolidação no Underground</div>
+                        <p>Participou de feats relevantes na cena underground paulista e lançou o EP <em>Tsunami Season</em> (2024), experimentando a fusão de trap e funk mandela.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-year">2025 - 2026 — Projeção Nacional</div>
+                        <p>Lançou seu álbum de estreia <em>É Disso Que Eu Me Alimento</em> (2025) e emplacou o hit viral <em>"P.I.T.T.Y. (Parecendo Uma Cafetina)"</em>, alcançando o topo das paradas e espaço em festivais pelo Brasil.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Estilo Musical e Identidade -->
+            <section class="card">
+                <h2>✨ Estilo & Proposta Musical</h2>
+                <p>
+                    A sonoridade de NandaTsunami se destaca pela versatilidade, transitando entre o peso do rap, a estética do funk paulista e nuances de R&B. Suas letras abordam temas variados com autenticidade:
+                </p>
+                <ul class="highlight-list">
+                    <li>
+                        <strong>Empoderamento Feminino</strong>
+                        Subverte a lógica de dominação masculina em gêneros urbanos.
+                    </li>
+                    <li>
+                        <strong>Autoconhecimento</strong>
+                        Trata de saúde mental, término de relacionamentos e cura emocional.
+                    </li>
+                    <li>
+                        <strong>Espiritualidade & Misticismo</strong>
+                        Elemento frequente em sua estética visual e composição lírica.
+                    </li>
+                </ul>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>Blog Fansite | NandaTsunami &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
